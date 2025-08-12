@@ -1,0 +1,45 @@
+package com.fdmgroup.dependenciesExercises;
+
+public class Processor {
+	
+	// instance attributes
+	private final String MODEL;
+	private final double SPEED;
+	private final int NUMBER_OF_CORES;
+	
+	
+	// constructor
+	public Processor(String model, double speed, int number_of_cores) {
+		MODEL = model;
+		SPEED = speed;
+		NUMBER_OF_CORES = number_of_cores;
+	}
+
+
+	// getters and setters
+	public String getMODEL() {
+		return MODEL;
+	}
+
+	public double getSPEED() {
+		return SPEED;
+	}
+
+	public int getNUMBER_OF_CORES() {
+		return NUMBER_OF_CORES;
+	}
+	
+	
+	// instance methods
+	public void processData(String data) {
+		System.out.println("processData " + data);
+	}
+
+
+	@Override
+	public String toString() {
+		return "Processor [MODEL=" + MODEL + ", SPEED=" + SPEED + ", NUMBER_OF_CORES=" + NUMBER_OF_CORES + "]";
+	}
+	
+}
+

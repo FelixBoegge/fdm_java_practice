@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Delete resource &apos;SpringBookLibrary&apos;" deleteContents="true" description="Delete resource &apos;SpringBookLibrary&apos;" element1="/SpringBookLibrary" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1688458054956"/>&#x0A;<refactoring comment="Rename resource &apos;felixboegge-spring-assessment1&apos; to &apos;Felix_Boegge_springWeek1Project&apos;" description="Rename resource &apos;felixboegge-spring-assessment1&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/felixboegge-spring-assessment1" name="Felix_Boegge_springWeek1Project" stamp="1688718687865" updateReferences="true"/>
+</session>

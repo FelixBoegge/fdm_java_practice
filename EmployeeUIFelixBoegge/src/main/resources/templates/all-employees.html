@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html xmlns:th="www.thymeleaf.org">
+<head>
+<meta charset="ISO-8859-1">
+<title>All Employees</title>
+<link rel="stylesheet" media="all" type="text/css" th:href"@{/css/employeeStyle.css}" href="/css/employeeStyle.css"/>
+</head>
+<body>
+	<h1>All Employees</h1>
+	<hr>
+	<div>
+		<a th:href="@{allEmployees}">refresh</a>
+		<a th:href="@{addEmployee}">add employee</a>
+	</div>
+	<div>
+		<h2>Search by Name:</h2>
+		<form th:action="@{searchByName}" method="GET">
+			<input type="text" th:name="name">
+			<input type="submit" value="search">
+		</form>
+	</div>
+	<hr>
+	<table>
+		<thead>
+			<tr>
+				<th>First Name</th>
+				<th>Last Name</th>
+				<th>Salary</th>
+				<th>State</th>
+				<th>Country</th>
+				<th id="details"></th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr th:each="employee : ${allEmployees}">
+				<td th:text="${employee.firstName}"></td>
+				<td th:text="${employee.lastName}"></td>
+				<td th:text="${employee.salary}"  id="salary"></td>
+				<td th:text="${employee.state}"></td>
+				<td th:text="${employee.country}"></td>
+				<td>
+					<a th:href="@{detailEmployee(id=${employee.id})}">details</a>
+				</td>
+			</tr>
+		</tbody>
+	</table>
+</body>
+</html>

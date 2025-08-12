@@ -1,0 +1,21 @@
+@charset "ISO-8859-1";
+
+* {
+	padding: 0.2%;
+	font-family: sans-serif;
+	font-size: medium;
+}
+
+hr {
+	padding: 0;
+}
+
+body {
+	width: 90%;
+	margin: auto;
+}
+
+.error-message {
+	color: red;
+	font-weight: bold;
+}

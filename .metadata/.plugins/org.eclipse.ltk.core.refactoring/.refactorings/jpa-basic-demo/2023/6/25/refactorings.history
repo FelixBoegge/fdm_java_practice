@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename local variable &apos;em&apos; in &apos;com.fdmgroup.jpa.Main.main(...)&apos; to &apos;emPersist&apos;&#x0D;&#x0A;- Original project: &apos;jpa-basic-demo&apos;&#x0D;&#x0A;- Original element: &apos;com.fdmgroup.jpa.Main.main(String[]).em&apos;&#x0D;&#x0A;- Renamed element: &apos;em&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename local variable &apos;em&apos;" id="org.eclipse.jdt.ui.rename.local.variable" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.fdmgroup.jpa{Main.java[Main~main~\[QString;@em!448!492!462!463!QEntityManager;!0!false" name="emPersist" references="true" stamp="1687181879449" version="1.0"/>
+</session>

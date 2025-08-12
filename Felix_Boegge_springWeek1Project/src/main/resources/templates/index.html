@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.com">
+<head>
+<meta charset="ISO-8859-1">
+<title>Employee Manager</title>
+</head>
+<body>
+	<h1>Employee Manager</h1>
+	<hr>
+	<a href="/show-employees">Show all employees</a>
+	<br>
+	<a href="/add-employee">Add a new employee</a>
+	<hr>
+	<form method="POST" th:action="@{search-by-address}">
+		<label>Search by address:</label>
+		<input type="text" name="address"/>
+		<input type="submit" name="Search"/>
+	</form>
+	<br>
+	<form method="POST" th:action="@{search-by-fullName}">
+		<label>Search by name:</label>
+		<input type="text" name="fullName"/>
+		<input type="submit" name="Search"/>
+	</form>
+</body>
+</html>

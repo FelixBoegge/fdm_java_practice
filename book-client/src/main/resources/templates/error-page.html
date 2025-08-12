@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="www.thymeleaf.org">
+<head>
+<meta charset="ISO-8859-1">
+<title>Error Page</title>
+<link rel="stylesheet" media="all" type="text/css" th:href"@{/css/client.css}" href="/css/client.css"/>
+</head>
+<body>
+	<hr>
+	<h1>Error Code: <span th:text="${errorCode}" class="error-message"></span></h1>
+	<h3 th:text="${errorMessage}" class="error-message"></h3>
+	<a th:href="@{allBooks}">Back to all books</a>
+	<hr>
+
+</body>
+</html>

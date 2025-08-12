@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;excercise&apos; to &apos;DataTypesExcercise&apos;&#x0D;&#x0A;- Original project: &apos;DataTypes&apos;&#x0D;&#x0A;- Original element: &apos;excercise&apos;&#x0D;&#x0A;- Renamed element: &apos;DataTypesExcercise&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;excercise&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;{excercise.java[excercise" matchStrategy="1" name="DataTypesExcercise" qualified="false" references="true" similarDeclarations="false" stamp="1684835412977" textual="false" version="1.0"/>
+</session>

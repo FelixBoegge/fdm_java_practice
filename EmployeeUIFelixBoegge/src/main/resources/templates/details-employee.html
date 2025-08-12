@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html xmlns:th="www.thymeleaf.org">
+<head>
+<meta charset="ISO-8859-1">
+<title>Details Page</title>
+<link rel="stylesheet" media="all" type="text/css" th:href"@{/css/employeeStyle.css}" href="/css/employeeStyle.css"/>
+</head>
+<body>
+	<h1>Details</h1>
+	<hr>
+	<table id="details-table">
+		<tbody>
+			<tr>
+				<td id="details-attribute"><h2>First Name:</h2></td>
+				<td th:text="${employee.firstName}"></td>
+			</tr>
+			<tr>
+				<td><h2>Last Name:</h2></td>
+				<td th:text="${employee.lastName}"></td>
+			</tr>
+			<tr>
+				<td><h2>Salary:</h2></td>
+				<td th:text="${employee.salary}"></td>
+			</tr>
+			<tr>
+				<td><h2>State:</h4></td>
+				<td th:text="${employee.state}"></td>
+			</tr>
+			<tr>
+				<td><h2>Country:</h2></td>
+				<td th:text="${employee.country}"></td>
+			</tr>
+		</tbody>
+	</table>
+	<hr>
+	<a th:href="@{editEmployee(id=${employee.id})}">edit</a>
+	<a th:href="@{deleteEmployee(id=${employee.id})}">delete</a>
+	<a th:href="@{allEmployees}">back</a>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html xmlns:th="www.thymeleaf.org">
+<head>
+<meta charset="ISO-8859-1">
+<title>Add Employee</title>
+<link rel="stylesheet" media="all" type="text/css" th:href"@{/css/employeeStyle.css}" href="/css/employeeStyle.css"/>
+</head>
+<body>
+	<h1>Add a new Employee</h1>
+	<hr>
+	<div th:each="error : ${errorMessages}">
+		<hr>
+		<span th:text="${error}" class="error-message"></span>
+	</div>
+	<form th:action="@{addEmployeeSubmit}" method="POST" th:object="${employee}">
+		<div class="input-container">
+			<label>First Name:</label>
+			<input type="text" th:field="*{firstName}">
+		</div>
+		<div class="input-container">
+			<label>Last Name:</label>
+			<input type="text" th:field="*{lastName}">
+		</div>
+		<div class="input-container">
+			<label>Salary:</label>
+			<input type="number" th:field="*{salary}" value="0">
+		</div>
+		<div class="input-container">
+			<label>State:</label>
+			<input type="text" th:field="*{state}">
+		</div>
+		<div class="input-container">
+			<label>Country:</label>
+			<input type="text" th:field="*{country}">
+		</div>
+		<div>
+			<input type="submit" value="add">
+		</div>
+	</form>
+	<hr>
+	<a th:href="@{allEmployees}">back to all employees</a>
+</body>
+</html>

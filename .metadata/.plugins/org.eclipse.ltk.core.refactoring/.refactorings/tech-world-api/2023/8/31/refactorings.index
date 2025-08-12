@@ -1,0 +1,25 @@
+1690879659876	Delete element
+1690879663056	Delete element
+1690884750539	Delete element
+1690886965123	Delete element
+1690892999342	Delete element
+1690903423880	Delete element
+1690903654324	Delete element
+1690906533430	Delete element
+1690906541481	Delete element
+1690985344137	Rename package 'com.fdmgroup.models'
+1690985351254	Rename package 'com.fdmgroup.controllers'
+1690985366155	Rename package 'com.fdmgroup.repositories'
+1690985380947	Rename package 'com.fdmgroup.services'
+1690985410413	Delete element
+1690985996482	Delete element
+1690986855075	Rename type 'ProductControllerAdvice'
+1690986887455	Move compilation unit
+1690986893836	Delete element
+1690987284896	Delete element
+1690990757606	Delete element
+1690991468422	Delete element
+1691001229127	Delete element
+1691001237378	Rename type 'AddProductDto'
+1691006189864	Delete element
+1691091257408	Rename field 'customerService'

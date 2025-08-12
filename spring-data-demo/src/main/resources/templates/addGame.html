@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.com">
+<head>
+<meta charset="ISO-8859-1">
+<title>Add Game</title>
+</head>
+<body>
+	<h1>Add Game</h1>
+	
+	<hr>
+	
+	<form method="POST" th:object="${game}" th:action="@{submit-new-game}">
+		<!-- <label>ID: </label>  -->
+		<input name="id" th:type="hidden" th:field="*{id}"/>
+		<br />
+		
+		<label>Name: </label>
+		<input name="name" th:type="text" th:field="*{name}"/>
+		<br />
+		
+		<label>Publisher: </label>
+		<input name="publisher" th:type="text" th:field="*{publisher}"/>
+		<br />
+		
+		<label>Rating: </label>
+		<input name="rating" th:type="number" th:field="*{rating}"/>
+		<br />
+		
+		<label>Price: </label>
+		<input name="price" th:type="number" th:field="*{price}" step="0.01"/>
+		<br />
+		
+		<input type="submit" value="Add Game" />
+	
+	</form>
+	
+	<hr>
+	
+	<p>
+		<b th:text="${errorMessege}"></b>
+	</p>
+	
+	<a href ="/">Back to homepage</a>
+
+</body>
+</html>

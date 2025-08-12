@@ -1,0 +1,43 @@
+--sellers
+INSERT INTO Sellers(seller_id, username, password, first_name, last_name) VALUE (nextval('seller_id_seq'), 'jonny', 'password', 'Jon', 'Snow');
+INSERT INTO Sellers(seller_id, username, password, first_name, last_name) VALUE (nextval('seller_id_seq'), 'robby', 'password', 'Rob', 'Stark');
+
+--customers
+INSERT INTO Customers(customer_id, username, password, first_name, last_name) VALUE (nextval('customer_id_seq'), 'tomy', 'password', 'Tom', 'Hanks');
+INSERT INTO Customers(customer_id, username, password, first_name, last_name) VALUE (nextval('customer_id_seq'), 'frodo', 'password', 'Elijah', 'Wood');
+
+--admins
+INSERT INTO Admins(admin_id, username, password, first_name, last_name) VALUE (nextval('admin_id_seq'), 'obama', 'password', 'Barack', 'Obama');
+
+--categories
+INSERT INTO Categories(category_id, named) VALUES (nextval('category_id_seq'), 'Smartphone');
+INSERT INTO Categories(category_id, named) VALUES (nextval('category_id_seq'), 'Laptop');
+INSERT INTO Categories(category_id, named) VALUES (nextval('category_id_seq'), 'TV');
+
+--products
+INSERT INTO Products(product_id, name, price, category_id, stock, seller_id) VALUES (nextval('product_id_seq'), 'iPhone X', 1000, 1, 10, 1);
+INSERT INTO Products(product_id, name, price, category_id, stock, seller_id) VALUES (nextval('product_id_seq'), 'Samsung Galaxy S10+', 700, 1, 15, 1);
+INSERT INTO Products(product_id, name, price, category_id, stock, seller_id) VALUES (nextval('product_id_seq'), 'Acer Aspire', 400, 2, 40, 2);
+INSERT INTO Products(product_id, name, price, category_id, stock, seller_id) VALUES (nextval('product_id_seq'), 'Samsung Smart TV', 2000, 3, 50, 2);
+INSERT INTO Products(product_id, name, price, category_id, stock, seller_id) VALUES (nextval('product_id_seq'), 'Loewe power TV', 5000, 3, 3, 1);
+
+--cart items
+INSERT INTO Cart_Items(cart_item_id, product_id, quantity, price, cart_id) VALUES (nextval('cart_item_id_seq'), 1, 2, 2000, 1);
+INSERT INTO Cart_Items(cart_item_id, product_id, quantity, price, cart_id) VALUES (nextval('cart_item_id_seq'), 3, 1, 400, 1);
+INSERT INTO Cart_Items(cart_item_id, product_id, quantity, price, cart_id) VALUES (nextval('cart_item_id_seq'), 2, 3, 2400, 2);
+INSERT INTO Cart_Items(cart_item_id, product_id, quantity, price, cart_id) VALUES (nextval('cart_item_id_seq'), 4, 1, 2000, 2);
+INSERT INTO Cart_Items(cart_item_id, product_id, quantity, price, cart_id) VALUES (nextval('cart_item_id_seq'), 5, 1, 5000, 2);
+
+--carts
+INSERT INTO Carts(cart_id, customer_id, total_price) VALUES (nexval('cart_id_seq'), 1, 2400);
+INSERT INTO Carts(cart_id, customer_id, total_price) VALUES (nexval('cart_id_seq'), 2, 9400);
+
+--product reviews
+INSERT INTO Product_Reviews(product_review_id, content, rating, customer_id, product_id) VALUES (nextval('product_review_id_seq'), 'great product', 5, 1, 1);
+INSERT INTO Product_Reviews(product_review_id, content, rating, customer_id, product_id) VALUES (nextval('product_review_id_seq'), 'hated it', 1, 2, 1);
+INSERT INTO Product_Reviews(product_review_id, content, rating, customer_id, product_id) VALUES (nextval('product_review_id_seq'), 'is ok', 3, 2, 3);
+
+--seller reviews
+INSERT INTO Seller_Reviews(seller_review_id, content, rating, customer_id, seller_id) VALUES (nextval('seller_review_id_seq'), 'always has the best products', 5, 1, 1);
+INSERT INTO Seller_Reviews(seller_review_id, content, rating, customer_id, seller_id) VALUES (nextval('seller_review_id_seq'), 'fast delivery, good service', 4, 1, 2);
+INSERT INTO Seller_Reviews(seller_review_id, content, rating, customer_id, seller_id) VALUES (nextval('seller_review_id_seq'), 'never buy their products again', 1, 2, 2);

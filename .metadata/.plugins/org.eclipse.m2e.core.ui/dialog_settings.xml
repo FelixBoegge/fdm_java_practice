@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\felix\Downloads\simpleDBconnection\simpleDBconnection"/>
+			<item value="C:\Users\felix\workspace_eclipse\book-api"/>
+			<item value="C:\Users\felix\workspace_eclipse\academy-api"/>
+			<item value="C:\Users\felix\workspace_eclipse\spring-RESTapi-exercise"/>
+			<item value="C:\Users\felix\workspace_eclipse\felixboegge-spring-assessment1"/>
+			<item value="C:\Users\felix\workspace_eclipse\spring-data-demo"/>
+			<item value="C:\Users\felix\workspace_eclipse\spring-web-demo"/>
+			<item value="C:\Users\felix\workspace_eclipse\SpringCoreDemo"/>
+			<item value="C:\Users\felix\workspace_eclipse\JPAAssessment-H2"/>
+			<item value="C:\Users\felix\workspace_eclipse\jpa-inheritance"/>
+			<item value="C:\Users\felix\workspace_eclipse\jpa-demo-relationships"/>
+			<item value="C:\Users\felix\workspace_eclipse\jpa-basic-demo"/>
+			<item value="C:\Users\felix\eclipse-workspace\jdbc-demo"/>
+			<item value="C:\Users\felix\eclipse-workspace\Threading\src\Advanced threading examples"/>
+			<item value="C:\Users\felix\eclipse-workspace\Theading"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\felix\workspace_eclipse\jpa-basic-demo\src\main\java\com\fdmgroup\jpa\Main.java"/>
+			<item value="C:\Users\felix\eclipse-workspace\Threading\src\threadingExercise_3\GenerateNumberFiles.java"/>
+			<item value="C:\Users\felix\eclipse-workspace\MockitoExercise\src\test\java\com\fdmgroup\MockitoExercise\CatalogueTest.java"/>
+			<item value="C:\Users\felix\eclipse-workspace\OOD-Intermediate"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="All Catalogs"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+		</list>
+		<list key="groupId">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+			<item value="playAround"/>
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+			<item value="Diagonal"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+</section>

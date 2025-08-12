@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.com">
+<head>
+<meta charset="ISO-8859-1">
+<title>Game Management System</title>
+</head>
+<body>
+	<h1>Game Management System</h1>
+	<hr>
+	<a href="/add-game">Add a new game</a>
+	<br />
+	<a href="/show-games">Show all games</a>
+	<hr>
+	<form method="POST" th:action="@{search-by-name}">
+		<label>Search by name:</label>
+		<input type="text" name="name"/>
+		<input type="submit" name="Search"/>
+	</form>
+	<hr>
+	<form method="POST" th:action="@{search-by-publisher}">
+		<label>Search by publisher:</label>
+		<input type="text" name="publisher"/>
+		<input type="submit" name="Search"/>
+	</form>
+	<hr>
+	<form method="POST" th:action="@{search-by-price-less-than}">
+		<label>Search by price lower than:</label>
+		<input type="number" name="price"/>
+		<input type="submit" name="Search"/>
+	</form>
+</body>
+</html>

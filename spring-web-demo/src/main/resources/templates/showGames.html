@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.com">
+<head>
+<meta charset="ISO-8859-1">
+<title>Show Games</title>
+</head>
+<body>
+	<h1>Show All Games</h1>
+
+	<hr>
+
+	<table>
+		<thead>
+			<tr>
+				<th>ID</th>
+				<th>NAME</th>
+				<th>PUBLISHER</th>
+				<th>RATING</th>
+				<th>PRICE</th>
+				<th>ACTIONS</th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr th:each="game : ${games}">
+				<td th:text="${game.id}"></td>
+				<td th:text="${game.name}"></td>
+				<td th:text="${game.publisher}"></td>
+				<td th:text="${game.rating}"></td>
+				<td th:text="${game.price}"></td>
+				<td>
+					<a th:href="@{game-details(id=${game.id})}">Details</a>
+					<a th:href="@{edit-game(id=${game.id})}">Edit</a>
+					<a th:href="@{delete-game(id=${game.id})}">Delete</a>
+				</td>
+			</tr>
+		</tbody>
+	</table>
+
+	<hr>
+
+	<a href="/">Back to homepage</a>
+</body>
+</html>

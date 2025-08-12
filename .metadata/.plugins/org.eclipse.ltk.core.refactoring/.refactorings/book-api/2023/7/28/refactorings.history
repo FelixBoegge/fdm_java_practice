@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move element &apos;BookMapper.java&apos; to &apos;book-api/src/main/java/com.fdmgroup.mapper&apos;&#x0D;&#x0A;- Original project: &apos;book-api&apos;&#x0D;&#x0A;- Destination element: &apos;book-api/src/main/java/com.fdmgroup.mapper&apos;&#x0D;&#x0A;- Original element: &apos;com.fdmgroup.BookMapper.java&apos;&#x0D;&#x0A;- Update references to refactored element" description="Move compilation unit" destination="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.fdmgroup.mapper" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.fdmgroup{BookMapper.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.move" patterns="*" policy="org.eclipse.jdt.ui.moveResources" qualified="false" references="true" stamp="1689325188164" units="1" version="1.0"/>
+</session>

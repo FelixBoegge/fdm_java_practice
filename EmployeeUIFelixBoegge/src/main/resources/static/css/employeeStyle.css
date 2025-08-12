@@ -1,0 +1,64 @@
+@charset "ISO-8859-1";
+
+* {
+	padding: 0.2%;
+	font-family: sans-serif;
+	font-size: medium;
+}
+
+hr {
+	padding: 0;
+}
+
+body {
+	width: 90%;
+	margin: auto;
+}
+
+a {
+	text-decoration: none;
+	color: #1bdb0d;	
+	font-weight: bold;
+}
+
+a:hover {
+	color: #107808;
+	text-decoration: underline;
+}
+
+th {
+	width: 10%;
+	border-bottom: 1px solid black;
+}
+
+#details {
+	border: 0;
+}
+
+
+#salary {
+	text-align: right;
+}
+
+.error-message {
+	color: red;
+	font-weight: bold;
+}
+
+#details-table {
+	width: 30%;
+}
+
+#details-attribute {
+	width: 30%;
+}
+
+.input-container {
+	width: 50%;
+	display: grid;
+	grid-template-columns: 15% auto;
+}
+
+.input-container #salary {
+	text-align: left;
+}

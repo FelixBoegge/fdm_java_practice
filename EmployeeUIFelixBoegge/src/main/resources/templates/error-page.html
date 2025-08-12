@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="www.thymeleaf.org">
+<head>
+<meta charset="ISO-8859-1">
+<title>ERROR PAGE</title>
+<link rel="stylesheet" media="all" type="text/css" th:href"@{/css/employeeStyle.css}" href="/css/employeeStyle.css"/>
+</head>
+<body>
+	<hr>
+	<h1>Error Code: <span th:text="${errorCode}" class="error-message"></span></h1>
+	<h3 th:text="${errorMessage}" class="error-message"></h3>
+	<a th:href="@{allEmployees}">Back to all employees</a>
+	<hr>
+</body>
+</html>

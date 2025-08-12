@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="www.thymeleaf.org">
+<head>
+<meta charset="ISO-8859-1">
+<title>Edit Book</title>
+<link rel="stylesheet" media="all" type="text/css" th:href"@{/css/client.css}" href="/css/client.css"/>
+</head>
+<body>
+	<div>
+		<h2>Edit Book</h2>
+		<a th:href="@{allBooks}">all books</a>
+	</div>
+	<hr>
+	<form th:action="@{editBookSubmit}" method="POST" th:object="${book}">
+		<div>
+			<label>Title:</label>
+			<input type="text" th:field="*{title}">
+		<div>
+		</div>
+			<label>Edition:</label>
+			<input type="text" th:field="*{edition}">
+		<div>
+		</div>
+			<label>Pages:</label>
+			<input type="number" th:field="*{pages}">
+		<div>
+		</div>
+			<label>Price:</label>
+			<input type="number" step="any" th:field="*{price}">
+		</div>
+		<div>
+			<input type="hidden" th:field="*{id}">
+		</div>
+		<div>
+			<input type="submit" value="edit book">
+		</div>
+	</form>	
+</body>
+</html>

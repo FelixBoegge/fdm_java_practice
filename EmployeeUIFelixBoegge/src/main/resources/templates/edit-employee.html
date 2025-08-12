@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html xmlns:th="www.thymeleaf.org">
+<head>
+<meta charset="ISO-8859-1">
+<title>Edit Employee</title>
+<link rel="stylesheet" media="all" type="text/css" th:href"@{/css/employeeStyle.css}" href="/css/employeeStyle.css"/>
+</head>
+<body>
+	<h1>Edit Employee</h1>
+	<hr>
+	<form th:action="@{editEmployeeSubmit}" method="POST" th:object="${employee}">
+		<div>
+			<input type="hidden" th:field="*{id}">
+		</div>
+		<div>
+			<label>First Name:</label>
+			<input type="text" th:field="*{firstName}">
+		<div>
+		</div>
+			<label>Last Name:</label>
+			<input type="text" th:field="*{lastName}">
+		<div>
+		</div>
+			<label>Salary:</label>
+			<input type="number" th:field="*{salary}">
+		<div>
+		</div>
+			<label>State:</label>
+			<input type="text" th:field="*{state}">
+		</div>
+		</div>
+			<label>Country:</label>
+			<input type="text" th:field="*{country}">
+		</div>
+		<div>
+			<input type="submit" value="edit">
+		</div>
+	</form>
+	<hr>
+	<a th:href="@{allEmployees}">back to all employees</a>
+</body>
+</html>

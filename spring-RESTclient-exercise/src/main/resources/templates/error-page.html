@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="www.thymeleaf.org">
+<head>
+<meta charset="ISO-8859-1">
+<title>Error Page</title>
+<link rel="stylesheet" media="all" type="text/css" th:href"@{/css/client.css}" href="/css/client.css"/>
+</head>
+<body>
+	<hr>
+	<h1 th:text="${errorCode}" class="error-message"></h1>
+	<h3 th:text="${errorMessage}" class="error-message"></h3>
+	<hr>
+	<a th:href="@{registerPage}">to registration</a>
+	<a th:href="@{loginPage}">to login</a>
+
+	
+</body>
+</html>

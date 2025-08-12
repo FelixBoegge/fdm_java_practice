@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="www.thymeleaf.org">
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+<link rel="stylesheet" media="all" type="text/css" th:href"@{/css/client.css}" href="/css/client.css"/>
+</head>
+<body>
+	<div>
+		<h2>All Books</h2>
+		<a th:href="@{allBooks}">refresh</a>
+		<a th:href="@{addBook}">add book</a>
+	</div>
+	<hr>
+	<table>
+		<thead>
+			<tr>
+				<th>Title</th>
+				<th>Edition</th>
+				<th>Pages</th>
+				<th>Price</th>
+				<th>Action</th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr th:each="book : ${allBooks}">
+				<td th:text="${book.title}"></td>
+				<td th:text="${book.edition}"></td>
+				<td th:text="${book.pages}"></td>
+				<td th:text="${book.price}"></td>
+				<td>
+					<a th:href="@{editBook(id=${book.id})}">edit</a>
+					<a th:href="@{deleteBook(id=${book.id})}">delete</a>
+				</td>
+			</tr>
+		</tbody>
+	</table>
+</body>
+</html>
